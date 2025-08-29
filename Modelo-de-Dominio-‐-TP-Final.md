@@ -1,5 +1,3 @@
-# Modelo de Dominio – TP Final
-
 ## 📌 Imagen final del diagrama de clases
 URL: https://drive.google.com/file/d/15XI486Q5jfo8jwoWQ0jPL54ESljiSzTe/view?usp=drive_link
 
